@@ -6,7 +6,7 @@ Welcome to the web wiki!
  
        کارگاه نوروالکترونیک - پویا پاکاریان
         کتگرۀ علوم اعصاب علامه حلی‌ 1
-        https://www.helli.ir/portal/sites/default/files/u3184/img_20230815_091101_452.jpg
+[        https://www.helli.ir/portal/sites/default/files/u3184/img_20230815_091101_452.jpg](        https://www.helli.ir/portal/sites/default/files/u3184/img_20230815_091101_452.jpg)
 
         دورۀ هوش مصنوعی - پویا پاکاریان
         پژوهشی و پیشرفته علامه حلی 3
